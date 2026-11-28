@@ -27278,7 +27278,28 @@
       "transliteration": "Zavolám ti později, jo",
       "category": "Time",
       "generated_at": "2026-11-28T16:41:37.338114"
+    },
+    {
+      "english": "I’m here for you, really.",
+      "czech": "Jsem tu pro tebe, opravdu.",
+      "transliteration": "Jsem tu pro tebe, orojmuta.",
+      "category": "Kindness",
+      "generated_at": "2026-11-28T22:21:02.233378"
+    },
+    {
+      "english": "You can count on me.",
+      "czech": "Můžeš na mě spolehnout.",
+      "transliteration": "Mužeš na mě spoléhnout.",
+      "category": "Kindness",
+      "generated_at": "2026-11-28T22:21:02.233390"
+    },
+    {
+      "english": "No worries, zvládneš to.",
+      "czech": "Klid, zvládneš to.",
+      "transliteration": "Klid, zvládneš to.",
+      "category": "Kindness",
+      "generated_at": "2026-11-28T22:21:02.233392"
     }
   ],
-  "last_updated": "2026-11-28T16:41:37.338116"
+  "last_updated": "2026-11-28T22:21:02.233394"
 }
