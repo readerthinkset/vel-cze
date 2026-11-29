@@ -27299,7 +27299,28 @@
       "transliteration": "Klid, zvládneš to.",
       "category": "Kindness",
       "generated_at": "2026-11-28T22:21:02.233392"
+    },
+    {
+      "english": "Thanks, I really appreciate it.",
+      "czech": "Díky, moc si toho vážím.",
+      "transliteration": "Díky, moc si toho vážím.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T06:25:02.890841"
+    },
+    {
+      "english": "Thank you, that helped a lot.",
+      "czech": "Děkuju, to mi hodně pomohlo.",
+      "transliteration": "Děkuju, to mi hodně pomohlo.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T06:25:02.890854"
+    },
+    {
+      "english": "Thanks again, you made it easy.",
+      "czech": "Ještě jednou díky, bylo to snadné.",
+      "transliteration": "Ještě jednou díky, bylo to snadné.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T06:25:02.890855"
     }
   ],
-  "last_updated": "2026-11-28T22:21:02.233394"
+  "last_updated": "2026-11-29T06:25:02.890856"
 }
