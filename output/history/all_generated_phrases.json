@@ -27362,7 +27362,28 @@
       "transliteration": "Když tě slyším, hned se usměju",
       "category": "Love",
       "generated_at": "2026-11-29T22:26:16.280883"
+    },
+    {
+      "english": "Mom, I’m home, can you hear me?",
+      "czech": "Mami, jsem doma, slyšíš mě?",
+      "transliteration": "Mami, jsem doma, slyšíš mě?",
+      "category": "Family Terms",
+      "generated_at": "2026-11-30T07:04:36.460246"
+    },
+    {
+      "english": "Dad, come here, I need help.",
+      "czech": "Tati, pojď sem, potřebuju pomoct.",
+      "transliteration": "Tati, pojď sem, potřebuju pomoct.",
+      "category": "Family Terms",
+      "generated_at": "2026-11-30T07:04:36.460259"
+    },
+    {
+      "english": "Can you call my mom, please?",
+      "czech": "Můžeš zavolat mojí mámě, prosím?",
+      "transliteration": "Můžeš zavolat mojí mámě, prosím?",
+      "category": "Family Terms",
+      "generated_at": "2026-11-30T07:04:36.460260"
     }
   ],
-  "last_updated": "2026-11-29T22:26:16.280884"
+  "last_updated": "2026-11-30T07:04:36.460262"
 }
