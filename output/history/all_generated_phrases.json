@@ -27425,7 +27425,28 @@
       "transliteration": "Skvěle to vysvětluješ.",
       "category": "Compliments",
       "generated_at": "2026-12-01T06:23:30.891653"
+    },
+    {
+      "english": "Where is the nearest supermarket?",
+      "czech": "Kde je nejbližší supermarket?",
+      "transliteration": "Kde je nejbližší supermarket?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T15:20:33.938894"
+    },
+    {
+      "english": "How do I get to the center?",
+      "czech": "Jak se dostanu do centra?",
+      "transliteration": "Jak se dostanu do centra?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T15:20:33.938906"
+    },
+    {
+      "english": "Do you have this in English?",
+      "czech": "Máte to prosím anglicky?",
+      "transliteration": "Máte to prosím anglicky?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T15:20:33.938908"
     }
   ],
-  "last_updated": "2026-12-01T06:23:30.891655"
+  "last_updated": "2026-12-01T15:20:33.938910"
 }
