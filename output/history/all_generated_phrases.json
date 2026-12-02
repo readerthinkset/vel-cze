@@ -27446,7 +27446,28 @@
       "transliteration": "Máte to prosím anglicky?",
       "category": "Travel",
       "generated_at": "2026-12-01T15:20:33.938908"
+    },
+    {
+      "english": "Stand your ground, even quietly.",
+      "czech": "Stůj si za svým, i potichu.",
+      "transliteration": "Stuj si za svej, i potichu",
+      "category": "Strength",
+      "generated_at": "2026-12-02T05:30:34.503106"
+    },
+    {
+      "english": "Hold on, when it gets heavy.",
+      "czech": "Vydrž, i když je toho hodně.",
+      "transliteration": "Vydrž, i když je toho hodně",
+      "category": "Strength",
+      "generated_at": "2026-12-02T05:30:34.503121"
+    },
+    {
+      "english": "Keep your head up, stay kind.",
+      "czech": "Drž se při zemi, ale buď laskavý.",
+      "transliteration": "Drž se při zemi, ale buď laskavý",
+      "category": "Strength",
+      "generated_at": "2026-12-02T05:30:34.503122"
     }
   ],
-  "last_updated": "2026-12-01T15:20:33.938910"
+  "last_updated": "2026-12-02T05:30:34.503124"
 }
