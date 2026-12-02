@@ -27467,7 +27467,28 @@
       "transliteration": "Drž se při zemi, ale buď laskavý",
       "category": "Strength",
       "generated_at": "2026-12-02T05:30:34.503122"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "czech": "Dobrý den, těší mě.",
+      "transliteration": "Dobry den, teshi me.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-02T13:29:00.187150"
+    },
+    {
+      "english": "Thank you very much.",
+      "czech": "Děkuji mnohokrát.",
+      "transliteration": "Dekuji mnohokrat.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-02T13:29:00.187166"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "czech": "Dobré ráno, přeji krásný den.",
+      "transliteration": "Dobre rano, preji krasny den.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-02T13:29:00.187168"
     }
   ],
-  "last_updated": "2026-12-02T05:30:34.503124"
+  "last_updated": "2026-12-02T13:29:00.187170"
 }
