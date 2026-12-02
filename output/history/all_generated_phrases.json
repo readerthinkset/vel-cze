@@ -27488,7 +27488,28 @@
       "transliteration": "Dobre rano, preji krasny den.",
       "category": "Coffee Shop",
       "generated_at": "2026-12-02T13:29:00.187168"
+    },
+    {
+      "english": "Can you send it to me today?",
+      "czech": "Můžeš mi to poslat ještě dnes?",
+      "transliteration": "Můžeš mi to poslat ještě dnes?",
+      "category": "Work",
+      "generated_at": "2026-12-02T21:23:55.010812"
+    },
+    {
+      "english": "I’ll take care of the update.",
+      "czech": "Aktualizaci vyřídím já.",
+      "transliteration": "Aktualizaci vyřídím já.",
+      "category": "Work",
+      "generated_at": "2026-12-02T21:23:55.010828"
+    },
+    {
+      "english": "Let’s review what we agreed on.",
+      "czech": "Pojďme si projít, na čem jsme se dohodli.",
+      "transliteration": "Pojďme si projít, na čem jsme se dohodli.",
+      "category": "Work",
+      "generated_at": "2026-12-02T21:23:55.010829"
     }
   ],
-  "last_updated": "2026-12-02T13:29:00.187170"
+  "last_updated": "2026-12-02T21:23:55.010831"
 }
