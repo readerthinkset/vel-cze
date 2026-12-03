@@ -27530,7 +27530,28 @@
       "transliteration": "Dovol si byt trochu divny.",
       "category": "Creativity",
       "generated_at": "2026-12-03T09:54:42.424422"
+    },
+    {
+      "english": "Do you have a kids’ menu?",
+      "czech": "Máte dětské menu?",
+      "transliteration": "Máte dětské menü?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T17:51:51.459345"
+    },
+    {
+      "english": "Can I get it without onions?",
+      "czech": "Můžu to bez cibule?",
+      "transliteration": "Můžu to bez cibule?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T17:51:51.459357"
+    },
+    {
+      "english": "I’ll try the chef’s special, please.",
+      "czech": "Dám si dnešní specialitu, prosím.",
+      "transliteration": "Dám si dnešní specialitu, prosím.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T17:51:51.459359"
     }
   ],
-  "last_updated": "2026-12-03T09:54:42.424424"
+  "last_updated": "2026-12-03T17:51:51.459361"
 }
