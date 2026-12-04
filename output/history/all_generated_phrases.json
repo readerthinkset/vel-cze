@@ -27593,7 +27593,28 @@
       "transliteration": "Moje chyba, popletl jsem si to.",
       "category": "Apologizing",
       "generated_at": "2026-12-04T16:42:06.389257"
+    },
+    {
+      "english": "I need a different size, please.",
+      "czech": "Potřebuju prosím jinou velikost.",
+      "transliteration": "Potřebuju prosím jinoů velikost.",
+      "category": "Clothes",
+      "generated_at": "2026-12-04T22:58:11.204567"
+    },
+    {
+      "english": "These socks feel too tight.",
+      "czech": "Tyhle ponožky jsou mi moc těsné.",
+      "transliteration": "Thle ponožky jsou mi moc těsné.",
+      "category": "Clothes",
+      "generated_at": "2026-12-04T22:58:11.204579"
+    },
+    {
+      "english": "That sweater looks really warm.",
+      "czech": "Ten svetr vypadá hodně teple.",
+      "transliteration": "Ten svetr vypadá hodně teple.",
+      "category": "Clothes",
+      "generated_at": "2026-12-04T22:58:11.204581"
     }
   ],
-  "last_updated": "2026-12-04T16:42:06.389259"
+  "last_updated": "2026-12-04T22:58:11.204582"
 }
