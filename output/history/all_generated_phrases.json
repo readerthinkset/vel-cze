@@ -27572,7 +27572,28 @@
       "transliteration": "Ten klavír zní strašně čitelně",
       "category": "Music",
       "generated_at": "2026-12-04T00:24:28.492621"
+    },
+    {
+      "english": "Sorry, I didn’t mean it.",
+      "czech": "Promiň, nemyslel jsem to vážně.",
+      "transliteration": "Promiň, nemyslel jsem to važne.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T16:42:06.389239"
+    },
+    {
+      "english": "Sorry, I’m late again.",
+      "czech": "Promiň, zase jsem zpožděný.",
+      "transliteration": "Promiň, zase jsem zpožděný.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T16:42:06.389254"
+    },
+    {
+      "english": "My bad, I mixed things up.",
+      "czech": "Moje chyba, popletl jsem si to.",
+      "transliteration": "Moje chyba, popletl jsem si to.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T16:42:06.389257"
     }
   ],
-  "last_updated": "2026-12-04T00:24:28.492623"
+  "last_updated": "2026-12-04T16:42:06.389259"
 }
