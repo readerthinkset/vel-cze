@@ -27635,7 +27635,28 @@
       "transliteration": "Zvládáš toho víc, než si myslíš.",
       "category": "Hope",
       "generated_at": "2026-12-05T06:47:13.052099"
+    },
+    {
+      "english": "Hi, I’m just getting started with Czech.",
+      "czech": "Ahoj, s češtinou teprve začínám.",
+      "transliteration": "A-hoj, s che-tin-ou te-prve za-chí-nám.",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T16:51:58.871890"
+    },
+    {
+      "english": "Hi! I’m learning Czech for fun.",
+      "czech": "Ahoj! Učím se česky pro zábavu.",
+      "transliteration": "A-hoj! U-čím se che-sky pro zá-bá-vu.",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T16:51:58.871904"
+    },
+    {
+      "english": "Sorry, I don’t speak Czech well yet.",
+      "czech": "Promiňte, česky zatím moc neumím.",
+      "transliteration": "Pro-miň-te, che-sky za-tím moc u-mím.",
+      "category": "Introductions",
+      "generated_at": "2026-12-05T16:51:58.871906"
     }
   ],
-  "last_updated": "2026-12-05T06:47:13.052101"
+  "last_updated": "2026-12-05T16:51:58.871908"
 }
