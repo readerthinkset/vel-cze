@@ -27614,7 +27614,28 @@
       "transliteration": "Ten svetr vypadá hodně teple.",
       "category": "Clothes",
       "generated_at": "2026-12-04T22:58:11.204581"
+    },
+    {
+      "english": "There’s hope, even in small things.",
+      "czech": "Naděje je i v maličkostech.",
+      "transliteration": "Nadeje jei v maličkostech.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T06:47:13.052083"
+    },
+    {
+      "english": "Hold on, it will get easier.",
+      "czech": "Vydrž, bude líp.",
+      "transliteration": "Vydrž, bude líp.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T06:47:13.052098"
+    },
+    {
+      "english": "You’re doing better than you think.",
+      "czech": "Zvládáš toho víc, než si myslíš.",
+      "transliteration": "Zvládáš toho víc, než si myslíš.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T06:47:13.052099"
     }
   ],
-  "last_updated": "2026-12-04T22:58:11.204582"
+  "last_updated": "2026-12-05T06:47:13.052101"
 }
