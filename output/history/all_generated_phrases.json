@@ -27719,7 +27719,28 @@
       "transliteration": "Ptej se, a posLOuchej odPOvěď.",
       "category": "Wisdom",
       "generated_at": "2026-12-06T16:53:20.232931"
+    },
+    {
+      "english": "Sip your coffee, then head out",
+      "czech": "Dej si kávu, a vyraž ven",
+      "transliteration": "Dej si kávu, a vyraž ven",
+      "category": "Culture",
+      "generated_at": "2026-12-06T22:35:04.037922"
+    },
+    {
+      "english": "The tram arrives, right on time",
+      "czech": "Tramvaj přijede, přesně jak má",
+      "transliteration": "Tramvaj přijede, přesně jak má",
+      "category": "Culture",
+      "generated_at": "2026-12-06T22:35:04.037935"
+    },
+    {
+      "english": "Let’s take a walk, after lunch",
+      "czech": "Pojďme se projít, po obědě",
+      "transliteration": "Poyďme se projít, po obědě",
+      "category": "Culture",
+      "generated_at": "2026-12-06T22:35:04.037937"
     }
   ],
-  "last_updated": "2026-12-06T16:53:20.232932"
+  "last_updated": "2026-12-06T22:35:04.037938"
 }
