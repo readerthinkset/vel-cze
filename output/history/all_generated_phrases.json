@@ -27677,7 +27677,28 @@
       "transliteration": "Nadechni se, uklidni se, zkus jednu větu.",
       "category": "Perseverance",
       "generated_at": "2026-12-05T22:34:47.149696"
+    },
+    {
+      "english": "Sunlight warms my face, slowly.",
+      "czech": "Slunce mi hřeje tvář, pomalu.",
+      "transliteration": "Slunce mi hreje tvář, pomalu.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T06:34:48.848764"
+    },
+    {
+      "english": "The wind rattles the old gate.",
+      "czech": "Vítr cinká na starou bránu.",
+      "transliteration": "Vítr cinká na starou bránu.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T06:34:48.848781"
+    },
+    {
+      "english": "The river runs fast, under bridges.",
+      "czech": "Řeka pod mosty teče rychle.",
+      "transliteration": "Řeka pod mosty teče rychle.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T06:34:48.848784"
     }
   ],
-  "last_updated": "2026-12-05T22:34:47.149697"
+  "last_updated": "2026-12-06T06:34:48.848790"
 }
