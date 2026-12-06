@@ -27698,7 +27698,28 @@
       "transliteration": "Řeka pod mosty teče rychle.",
       "category": "Nature",
       "generated_at": "2026-12-06T06:34:48.848784"
+    },
+    {
+      "english": "Learn one thing, use it right away.",
+      "czech": "Nauč se jednu věc, hned ji použij.",
+      "transliteration": "NAuč se jednou věc, hned ji POužij.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T16:53:20.232913"
+    },
+    {
+      "english": "Say it, even if it feels awkward.",
+      "czech": "Řekni to, i když je to trapné.",
+      "transliteration": "Řekni to, i KDYŽ je to TRAPné.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T16:53:20.232929"
+    },
+    {
+      "english": "Ask, and listen to the answer.",
+      "czech": "Ptej se, a poslouchej odpověď.",
+      "transliteration": "Ptej se, a posLOuchej odPOvěď.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T16:53:20.232931"
     }
   ],
-  "last_updated": "2026-12-06T06:34:48.848790"
+  "last_updated": "2026-12-06T16:53:20.232932"
 }
