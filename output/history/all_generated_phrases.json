@@ -27761,7 +27761,28 @@
       "transliteration": "Přeju ti smích s rodinou u vás.",
       "category": "Holidays",
       "generated_at": "2026-12-07T07:04:00.612841"
+    },
+    {
+      "english": "I’d like one coffee, please.",
+      "czech": "Dám si jednu kávu, prosím.",
+      "transliteration": "Dam si jednu kávu, prosím",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T21:29:12.307952"
+    },
+    {
+      "english": "Is it good, or just okay?",
+      "czech": "Je to dobrý, nebo jen tak?",
+      "transliteration": "Je to dobrý, nebo jen tak",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T21:29:12.307968"
+    },
+    {
+      "english": "I’m not sure, sorry.",
+      "czech": "Nejsem si jistý, promiň.",
+      "transliteration": "Nejsem si jistý, promiň",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T21:29:12.307971"
     }
   ],
-  "last_updated": "2026-12-07T07:04:00.612842"
+  "last_updated": "2026-12-07T21:29:12.307973"
 }
