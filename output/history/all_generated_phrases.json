@@ -27782,7 +27782,28 @@
       "transliteration": "Nejsem si jistý, promiň",
       "category": "Purpose",
       "generated_at": "2026-12-07T21:29:12.307971"
+    },
+    {
+      "english": "I open my eyes, then I breathe in.",
+      "czech": "Otevřu oči, a nadechnu se.",
+      "transliteration": "Otevřu oči, a nadechnu se.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T04:46:41.394983"
+    },
+    {
+      "english": "I look at the alarm, not panicking.",
+      "czech": "Mrknu na budík, v klidu.",
+      "transliteration": "Mrknu na budík, v klidu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T04:46:41.394998"
+    },
+    {
+      "english": "I pull myself up, slow and steady.",
+      "czech": "Pomalu se zvednu z postele.",
+      "transliteration": "Pomalu se zvednu z postele.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T04:46:41.395000"
     }
   ],
-  "last_updated": "2026-12-07T21:29:12.307973"
+  "last_updated": "2026-12-08T04:46:41.395002"
 }
