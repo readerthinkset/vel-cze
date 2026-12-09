@@ -27887,7 +27887,28 @@
       "transliteration": "Cítím se skvěle, jako by všechno klapalo",
       "category": "Joy",
       "generated_at": "2026-12-09T10:24:50.673981"
+    },
+    {
+      "english": "Hi, how's it going today?",
+      "czech": "Ahoj, jak se dneska máš?",
+      "transliteration": "A-hoy, jak se dnes-ka maš?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-09T23:09:27.230216"
+    },
+    {
+      "english": "Hey, did you have a good day?",
+      "czech": "Nazdar, měl jsi dneska dobrý den?",
+      "transliteration": "Na-zdar, měl jsi dnes-ka dob-rý den?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-09T23:09:27.230234"
+    },
+    {
+      "english": "What are you up to right now?",
+      "czech": "Co teďka děláš?",
+      "transliteration": "Co tehď-ka děláš?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-09T23:09:27.230236"
     }
   ],
-  "last_updated": "2026-12-09T10:24:50.673983"
+  "last_updated": "2026-12-09T23:09:27.230238"
 }
