@@ -27929,7 +27929,28 @@
       "transliteration": "Děláš to dobře, pokračuj dál.",
       "category": "Positive Life",
       "generated_at": "2026-12-10T06:03:43.199207"
+    },
+    {
+      "english": "Thanks, I really needed it.",
+      "czech": "Díky, fakt jsem to potřeboval.",
+      "transliteration": "Díky, fakt jsem to potřeboval.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T13:45:22.364232"
+    },
+    {
+      "english": "Thank you, that was a huge help.",
+      "czech": "Díky, tohle mi hodně pomohlo.",
+      "transliteration": "Díky, tohle mi hodně pomohlo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T13:45:22.364244"
+    },
+    {
+      "english": "Thanks for jumping in so quickly.",
+      "czech": "Díky, že ses do toho tak rychle vložil.",
+      "transliteration": "Díky, že ses do toho tak rychle vložil.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T13:45:22.364246"
     }
   ],
-  "last_updated": "2026-12-10T06:03:43.199209"
+  "last_updated": "2026-12-10T13:45:22.364248"
 }
