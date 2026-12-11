@@ -27992,7 +27992,28 @@
       "transliteration": "Počkej, budu hned za chvíli.",
       "category": "Time",
       "generated_at": "2026-12-11T07:54:23.040801"
+    },
+    {
+      "english": "The goose honks, when I pass.",
+      "czech": "Husa zahýká, když projdu.",
+      "transliteration": "Husa zahýká, když projdu.",
+      "category": "Animals",
+      "generated_at": "2026-12-11T14:15:27.249129"
+    },
+    {
+      "english": "A seagull circles, over the beach.",
+      "czech": "Racka krouží nad pláží.",
+      "transliteration": "Racka krouží nad pláží.",
+      "category": "Animals",
+      "generated_at": "2026-12-11T14:15:27.249141"
+    },
+    {
+      "english": "The penguin waddles, toward the water.",
+      "czech": "Tučňák se loudá k vodě.",
+      "transliteration": "Tučňák se loudá k vodě.",
+      "category": "Animals",
+      "generated_at": "2026-12-11T14:15:27.249143"
     }
   ],
-  "last_updated": "2026-12-11T07:54:23.040803"
+  "last_updated": "2026-12-11T14:15:27.249145"
 }
