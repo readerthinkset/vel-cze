@@ -28013,7 +28013,28 @@
       "transliteration": "Tučňák se loudá k vodě.",
       "category": "Animals",
       "generated_at": "2026-12-11T14:15:27.249143"
+    },
+    {
+      "english": "A gentle drizzle starts to fall.",
+      "czech": "Začíná jemně mrholit.",
+      "transliteration": "Zah-ačíná jemně mrholit",
+      "category": "Weather",
+      "generated_at": "2026-12-12T01:15:07.918440"
+    },
+    {
+      "english": "The rain eases up for a bit.",
+      "czech": "Déšť na chvíli polevuje.",
+      "transliteration": "Dyš na chvíli polevu-je",
+      "category": "Weather",
+      "generated_at": "2026-12-12T01:15:07.918455"
+    },
+    {
+      "english": "The wind howls through the streets.",
+      "czech": "Po ulicích funí vítr jako zničehonic.",
+      "transliteration": "Po uli-cích funí vitr jako zničehonic",
+      "category": "Weather",
+      "generated_at": "2026-12-12T01:15:07.918457"
     }
   ],
-  "last_updated": "2026-12-11T14:15:27.249145"
+  "last_updated": "2026-12-12T01:15:07.918459"
 }
