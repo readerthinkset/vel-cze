@@ -28034,7 +28034,28 @@
       "transliteration": "Po uli-cích funí vitr jako zničehonic",
       "category": "Weather",
       "generated_at": "2026-12-12T01:15:07.918457"
+    },
+    {
+      "english": "Seko, pojď sem na chvíli.",
+      "czech": "Sestřičko, pojď sem na chvíli.",
+      "transliteration": "Se-stržik-o pojď sem na chvilku",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T07:59:05.584102"
+    },
+    {
+      "english": "Brácho, zrovna teď potřebuju pomoct.",
+      "czech": "Brácho, zrovna teď potřebuju pomoct.",
+      "transliteration": "Brácho zrovna teď pot-ře-bu-ju po-moht",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T07:59:05.584126"
+    },
+    {
+      "english": "Tati, udělej to prosím ještě jednou.",
+      "czech": "Tati, udělej to prosím ještě jednou.",
+      "transliteration": "Ta-ty udělej to pro-sím eště je-dnou",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T07:59:05.584128"
     }
   ],
-  "last_updated": "2026-12-12T01:15:07.918459"
+  "last_updated": "2026-12-12T07:59:05.584129"
 }
