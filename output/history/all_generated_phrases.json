@@ -28118,7 +28118,28 @@
       "transliteration": "Když budeš potřebovat, klidně se zeptej.",
       "category": "Self Improvement",
       "generated_at": "2026-12-13T06:12:14.437359"
+    },
+    {
+      "english": "Great, we’re ready to order now.",
+      "czech": "Tak jo, můžeme objednat.",
+      "transliteration": "Tak jo, můžeme objednat.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T12:25:14.636662"
+    },
+    {
+      "english": "What do you recommend for today?",
+      "czech": "Co dneska doporučujete?",
+      "transliteration": "Co dneska doporučujete?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T12:25:14.636678"
+    },
+    {
+      "english": "Do you have something spicy?",
+      "czech": "Máte něco pikantního?",
+      "transliteration": "Máte něco pikantního?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T12:25:14.636679"
     }
   ],
-  "last_updated": "2026-12-13T06:12:14.437360"
+  "last_updated": "2026-12-13T12:25:14.636680"
 }
