@@ -28139,7 +28139,28 @@
       "transliteration": "Máte něco pikantního?",
       "category": "Restaurant",
       "generated_at": "2026-12-13T12:25:14.636679"
+    },
+    {
+      "english": "I’m glad you’re here, really.",
+      "czech": "Jsem rád, že jsi tady.",
+      "transliteration": "Jsem rád, že jsi tady.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T23:33:12.235797"
+    },
+    {
+      "english": "Want to talk? I’ve got time.",
+      "czech": "Chceš si popovídat? Mám čas.",
+      "transliteration": "Chceš si popovídat? Mám čas.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T23:33:12.235811"
+    },
+    {
+      "english": "You’re not alone in this.",
+      "czech": "V tom nejsi sám.",
+      "transliteration": "V tom nejsi sám.",
+      "category": "Kindness",
+      "generated_at": "2026-12-13T23:33:12.235813"
     }
   ],
-  "last_updated": "2026-12-13T12:25:14.636680"
+  "last_updated": "2026-12-13T23:33:12.235816"
 }
