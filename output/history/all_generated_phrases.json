@@ -28181,7 +28181,28 @@
       "transliteration": "Nevím, nerozumím. Můžeš to vysvětlit?",
       "category": "Education",
       "generated_at": "2026-12-14T06:00:59.790095"
+    },
+    {
+      "english": "Can you send me the link?",
+      "czech": "Pošleš mi ten odkaz?",
+      "transliteration": "Posles mi ten odkaz?",
+      "category": "Work",
+      "generated_at": "2026-12-14T13:10:39.705740"
+    },
+    {
+      "english": "I’ll double-check the numbers.",
+      "czech": "Ještě zkontroluju ty čísla.",
+      "transliteration": "Jeste zkontroluju ty cisla.",
+      "category": "Work",
+      "generated_at": "2026-12-14T13:10:39.705757"
+    },
+    {
+      "english": "We need to decide by Friday.",
+      "czech": "Musíme se rozhodnout do pátku.",
+      "transliteration": "Musime se rozhodnout do patku.",
+      "category": "Work",
+      "generated_at": "2026-12-14T13:10:39.705758"
     }
   ],
-  "last_updated": "2026-12-14T06:00:59.790097"
+  "last_updated": "2026-12-14T13:10:39.705760"
 }
