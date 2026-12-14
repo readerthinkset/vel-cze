@@ -28160,7 +28160,28 @@
       "transliteration": "V tom nejsi sám.",
       "category": "Kindness",
       "generated_at": "2026-12-13T23:33:12.235813"
+    },
+    {
+      "english": "Let’s practice pronunciation, nice and slow.",
+      "czech": "Pojďme si zkusit výslovnost, pomalu.",
+      "transliteration": "Pojďme si zkusit výslovnost, pomalu.",
+      "category": "Education",
+      "generated_at": "2026-12-14T06:00:59.790081"
+    },
+    {
+      "english": "Can you repeat that, please?",
+      "czech": "Můžeš to zopakovat, prosím?",
+      "transliteration": "Můžeš to zopakovat, prosím?",
+      "category": "Education",
+      "generated_at": "2026-12-14T06:00:59.790093"
+    },
+    {
+      "english": "I don’t understand, can you explain?",
+      "czech": "Nevím, nerozumím. Můžeš to vysvětlit?",
+      "transliteration": "Nevím, nerozumím. Můžeš to vysvětlit?",
+      "category": "Education",
+      "generated_at": "2026-12-14T06:00:59.790095"
     }
   ],
-  "last_updated": "2026-12-13T23:33:12.235816"
+  "last_updated": "2026-12-14T06:00:59.790097"
 }
