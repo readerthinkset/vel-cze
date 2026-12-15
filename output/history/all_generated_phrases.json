@@ -28223,7 +28223,28 @@
       "transliteration": "Tré-nu-j kazdý den, klim-bě pět mi-nu-t.",
       "category": "Growth",
       "generated_at": "2026-12-15T04:35:55.256166"
+    },
+    {
+      "english": "I watch my spending every week.",
+      "czech": "Každý týden hlídám svoje výdaje.",
+      "transliteration": "Každý týden hlídám svoje výdaje.",
+      "category": "Finance",
+      "generated_at": "2026-12-15T12:24:21.697475"
+    },
+    {
+      "english": "I pay bills, before the deadline.",
+      "czech": "Platím účty dřív, než je deadline.",
+      "transliteration": "Platím účty dřív, než je deadline.",
+      "category": "Finance",
+      "generated_at": "2026-12-15T12:24:21.697487"
+    },
+    {
+      "english": "I set limits, and I stick to them.",
+      "czech": "Dám si limity a držím je.",
+      "transliteration": "Dám si limity a držím je.",
+      "category": "Finance",
+      "generated_at": "2026-12-15T12:24:21.697489"
     }
   ],
-  "last_updated": "2026-12-15T04:35:55.256168"
+  "last_updated": "2026-12-15T12:24:21.697494"
 }
