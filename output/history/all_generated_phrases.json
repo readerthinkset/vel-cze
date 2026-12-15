@@ -28244,7 +28244,28 @@
       "transliteration": "Dám si limity a držím je.",
       "category": "Finance",
       "generated_at": "2026-12-15T12:24:21.697489"
+    },
+    {
+      "english": "Red apples taste crisp and sweet.",
+      "czech": "Červená jablka chutnají křupavě a sladce.",
+      "transliteration": "Červená jablka chutnají křupavě a sladce.",
+      "category": "Colors",
+      "generated_at": "2026-12-15T18:58:59.374576"
+    },
+    {
+      "english": "That sky is pale gray today.",
+      "czech": "Tohle nebe je dnes světle šedé.",
+      "transliteration": "Tohle nebe je dnes světlе šedé.",
+      "category": "Colors",
+      "generated_at": "2026-12-15T18:58:59.374587"
+    },
+    {
+      "english": "Her lipstick is a soft rose.",
+      "czech": "Má rtěnku v jemné růžové.",
+      "transliteration": "Má rtěnku v jemné růžové.",
+      "category": "Colors",
+      "generated_at": "2026-12-15T18:58:59.374589"
     }
   ],
-  "last_updated": "2026-12-15T12:24:21.697494"
+  "last_updated": "2026-12-15T18:58:59.374591"
 }
