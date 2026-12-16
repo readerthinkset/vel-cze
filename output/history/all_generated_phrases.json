@@ -28286,7 +28286,28 @@
       "transliteration": "Když si povídáme, starosti zmizí.",
       "category": "Relationships",
       "generated_at": "2026-12-16T03:31:25.796213"
+    },
+    {
+      "english": "My elbow aches after the workout.",
+      "czech": "Můj loket bolí po tréninku.",
+      "transliteration": "Můj loket bolí po tréninku",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T07:37:50.196674"
+    },
+    {
+      "english": "My wrist feels stiff this morning.",
+      "czech": "Moje zápěstí je ráno ztuhlé.",
+      "transliteration": "Moje zápěstí je ráno ztuhlé",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T07:37:50.196689"
+    },
+    {
+      "english": "My knuckle is sore today.",
+      "czech": "Dnes mě bolí kloub na ruce.",
+      "transliteration": "Dnes mě bolí kloub na ruce",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T07:37:50.196690"
     }
   ],
-  "last_updated": "2026-12-16T03:31:25.796215"
+  "last_updated": "2026-12-16T07:37:50.196692"
 }
