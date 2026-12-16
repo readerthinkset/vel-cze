@@ -28328,7 +28328,28 @@
       "transliteration": "Mraky se líně táhnou kolem.",
       "category": "Nature",
       "generated_at": "2026-12-16T11:24:34.504970"
+    },
+    {
+      "english": "Say it once, nice and clear.",
+      "czech": "Řekni to jednou, pěkně čitelně.",
+      "transliteration": "R-yeh-kni to YEH-dnou, pyehk-neh CHI-tel-nyeh",
+      "category": "Directions",
+      "generated_at": "2026-12-16T18:42:01.428408"
+    },
+    {
+      "english": "Try it again, but slowly now.",
+      "czech": "Zkus to znovu, ale teď pomalu.",
+      "transliteration": "Zkus to ZNOVU, ale teď PO-ma-lu",
+      "category": "Directions",
+      "generated_at": "2026-12-16T18:42:01.428426"
+    },
+    {
+      "english": "Don’t rush, keep it smooth.",
+      "czech": "Nezrychluj, drž to plynule.",
+      "transliteration": "NeZRYCH-luj, dryž to PLYNU-lyah",
+      "category": "Directions",
+      "generated_at": "2026-12-16T18:42:01.428427"
     }
   ],
-  "last_updated": "2026-12-16T11:24:34.504972"
+  "last_updated": "2026-12-16T18:42:01.428429"
 }
