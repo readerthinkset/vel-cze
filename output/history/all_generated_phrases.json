@@ -28349,7 +28349,28 @@
       "transliteration": "NeZRYCH-luj, dryž to PLYNU-lyah",
       "category": "Directions",
       "generated_at": "2026-12-16T18:42:01.428427"
+    },
+    {
+      "english": "I’m really sorry, please forgive me.",
+      "czech": "Opravdu se omlouvám, prosím odpusť.",
+      "transliteration": "Opravdu se omlouvám, prosím odpusť.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T22:52:08.667752"
+    },
+    {
+      "english": "I didn’t mean it, I’m sorry.",
+      "czech": "Nemyslel jsem to zle, omlouvám se.",
+      "transliteration": "Nemyslel jsem to zle, omlouvám se.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T22:52:08.667770"
+    },
+    {
+      "english": "I was unfair, I’m sorry.",
+      "czech": "Byl jsem nefér, promiň.",
+      "transliteration": "Byl jsem nefér, promiň.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T22:52:08.667772"
     }
   ],
-  "last_updated": "2026-12-16T18:42:01.428429"
+  "last_updated": "2026-12-16T22:52:08.667775"
 }
