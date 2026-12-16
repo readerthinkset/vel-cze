@@ -28265,7 +28265,28 @@
       "transliteration": "Má rtěnku v jemné růžové.",
       "category": "Colors",
       "generated_at": "2026-12-15T18:58:59.374589"
+    },
+    {
+      "english": "You always understand me, somehow.",
+      "czech": "Vždycky mě nějak pochopíš.",
+      "transliteration": "Vždýcky mě nějak pochopíš.",
+      "category": "Relationships",
+      "generated_at": "2026-12-16T03:31:25.796192"
+    },
+    {
+      "english": "I feel calm when you’re around.",
+      "czech": "Když jsi tu, zklidním se.",
+      "transliteration": "Když jsi tu, zklidním se.",
+      "category": "Relationships",
+      "generated_at": "2026-12-16T03:31:25.796211"
+    },
+    {
+      "english": "We talk, and my worries fade.",
+      "czech": "Když si povídáme, starosti zmizí.",
+      "transliteration": "Když si povídáme, starosti zmizí.",
+      "category": "Relationships",
+      "generated_at": "2026-12-16T03:31:25.796213"
     }
   ],
-  "last_updated": "2026-12-15T18:58:59.374591"
+  "last_updated": "2026-12-16T03:31:25.796215"
 }
