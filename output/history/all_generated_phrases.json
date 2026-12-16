@@ -28307,7 +28307,28 @@
       "transliteration": "Dnes mě bolí kloub na ruce",
       "category": "Body Parts",
       "generated_at": "2026-12-16T07:37:50.196690"
+    },
+    {
+      "english": "Leaves rustle as I walk along.",
+      "czech": "Listí šustí, když jdu kolem.",
+      "transliteration": "Liští šustí, když jdu kolem.",
+      "category": "Nature",
+      "generated_at": "2026-12-16T11:24:34.504956"
+    },
+    {
+      "english": "The forest smells fresh after rain.",
+      "czech": "Po dešti les voní čerstvě.",
+      "transliteration": "Po dešti les voní čerstvě.",
+      "category": "Nature",
+      "generated_at": "2026-12-16T11:24:34.504968"
+    },
+    {
+      "english": "Clouds drift by, nice and slow.",
+      "czech": "Mraky se líně táhnou kolem.",
+      "transliteration": "Mraky se líně táhnou kolem.",
+      "category": "Nature",
+      "generated_at": "2026-12-16T11:24:34.504970"
     }
   ],
-  "last_updated": "2026-12-16T07:37:50.196692"
+  "last_updated": "2026-12-16T11:24:34.504972"
 }
