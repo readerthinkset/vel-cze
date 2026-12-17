@@ -28370,7 +28370,28 @@
       "transliteration": "Byl jsem nefér, promiň.",
       "category": "Forgiveness",
       "generated_at": "2026-12-16T22:52:08.667772"
+    },
+    {
+      "english": "This coffee tastes nice and strong.",
+      "czech": "Tahle káva chutná fakt silně.",
+      "transliteration": "Tahle káva chutná fakt silně.",
+      "category": "Food",
+      "generated_at": "2026-12-17T05:09:26.706177"
+    },
+    {
+      "english": "That salad is so fresh today.",
+      "czech": "Ten salát dneska chutná fakt čerstvě.",
+      "transliteration": "Ten salát dneska chutná fakt čerstvě.",
+      "category": "Food",
+      "generated_at": "2026-12-17T05:09:26.706191"
+    },
+    {
+      "english": "I love how the bread smells.",
+      "czech": "Miluju, jak to pečivo voní.",
+      "transliteration": "Miluju, jak to pečivo voní.",
+      "category": "Food",
+      "generated_at": "2026-12-17T05:09:26.706193"
     }
   ],
-  "last_updated": "2026-12-16T22:52:08.667775"
+  "last_updated": "2026-12-17T05:09:26.706195"
 }
