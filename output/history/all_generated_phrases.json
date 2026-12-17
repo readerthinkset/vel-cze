@@ -28391,7 +28391,28 @@
       "transliteration": "Miluju, jak to pečivo voní.",
       "category": "Food",
       "generated_at": "2026-12-17T05:09:26.706193"
+    },
+    {
+      "english": "Drink water, když je ti vedro.",
+      "czech": "Dej si vodu, když je ti vedro.",
+      "transliteration": "Dej si vo-do, když je ti ved-ro",
+      "category": "Health",
+      "generated_at": "2026-12-17T14:55:27.461597"
+    },
+    {
+      "english": "Go to bed early, feel better.",
+      "czech": "Choď spát dřív, bude ti líp.",
+      "transliteration": "Choď spát dřív, bude ti líp",
+      "category": "Health",
+      "generated_at": "2026-12-17T14:55:27.461611"
+    },
+    {
+      "english": "Eat something light, don't overdo.",
+      "czech": "Dej si něco lehkého, nepřepínej to.",
+      "transliteration": "Dej si ně-co leh-ké-ho, ne-pře-pí-nnej to",
+      "category": "Health",
+      "generated_at": "2026-12-17T14:55:27.461613"
     }
   ],
-  "last_updated": "2026-12-17T05:09:26.706195"
+  "last_updated": "2026-12-17T14:55:27.461616"
 }
