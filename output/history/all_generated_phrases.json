@@ -28538,7 +28538,28 @@
       "transliteration": "Do-brá prá-ce, mlu-víš plynule-ji.",
       "category": "Success",
       "generated_at": "2026-12-19T13:54:25.267955"
+    },
+    {
+      "english": "You’ve got this, just keep going.",
+      "czech": "Zvládneš to, jen pokračuj dál.",
+      "transliteration": "Zvládneš to, jen pokračuj dál",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T19:29:04.820762"
+    },
+    {
+      "english": "Small steps, and you’ll get there.",
+      "czech": "Malé krůčky, a bude to.",
+      "transliteration": "Malé krůčky, a bude to",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T19:29:04.820776"
+    },
+    {
+      "english": "Speak, even if it’s not perfect.",
+      "czech": "Mluv, i když to není dokonalé.",
+      "transliteration": "Mluv, i když to není dokonalé",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T19:29:04.820778"
     }
   ],
-  "last_updated": "2026-12-19T13:54:25.267957"
+  "last_updated": "2026-12-19T19:29:04.820781"
 }
