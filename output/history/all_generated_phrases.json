@@ -28496,7 +28496,28 @@
       "transliteration": "Vlez jim do toho, hned je zatlač.",
       "category": "Sports",
       "generated_at": "2026-12-18T20:17:45.164241"
+    },
+    {
+      "english": "I’ll take this jacket, please.",
+      "czech": "Vezmu si tuhle bundu, prosím.",
+      "transliteration": "Vezmu si tuhle bundu, prosím",
+      "category": "Clothes",
+      "generated_at": "2026-12-19T04:29:09.355992"
+    },
+    {
+      "english": "This shirt feels a bit stiff.",
+      "czech": "Ta košile se mi zdá tuhá.",
+      "transliteration": "Ta košile se mi zdá tuhá",
+      "category": "Clothes",
+      "generated_at": "2026-12-19T04:29:09.356008"
+    },
+    {
+      "english": "That color looks great on you.",
+      "czech": "Tu barvu máš fakt skvělou.",
+      "transliteration": "Tu barvu máš fakt skvělou",
+      "category": "Clothes",
+      "generated_at": "2026-12-19T04:29:09.356010"
     }
   ],
-  "last_updated": "2026-12-18T20:17:45.164243"
+  "last_updated": "2026-12-19T04:29:09.356011"
 }
