@@ -28517,7 +28517,28 @@
       "transliteration": "Tu barvu máš fakt skvělou",
       "category": "Clothes",
       "generated_at": "2026-12-19T04:29:09.356010"
+    },
+    {
+      "english": "Great, you’re understood, keep going.",
+      "czech": "Super, rozumím ti, pokračuj dál.",
+      "transliteration": "Su-per, rozu-mím ti, pokračuj dál.",
+      "category": "Success",
+      "generated_at": "2026-12-19T13:54:25.267941"
+    },
+    {
+      "english": "Nice, that sounds really natural.",
+      "czech": "To je skvělý, zní to fakt přirozeně.",
+      "transliteration": "To je skvě-lý, zní to fakt přiro-ze-ně.",
+      "category": "Success",
+      "generated_at": "2026-12-19T13:54:25.267953"
+    },
+    {
+      "english": "Good work, you’re speaking more smoothly.",
+      "czech": "Dobrá práce, mluvíš plynuleji.",
+      "transliteration": "Do-brá prá-ce, mlu-víš plynule-ji.",
+      "category": "Success",
+      "generated_at": "2026-12-19T13:54:25.267955"
     }
   ],
-  "last_updated": "2026-12-19T04:29:09.356011"
+  "last_updated": "2026-12-19T13:54:25.267957"
 }
