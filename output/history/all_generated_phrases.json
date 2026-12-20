@@ -28580,7 +28580,28 @@
       "transliteration": "Tvoje láska mi rozjasní dny.",
       "category": "Love",
       "generated_at": "2026-12-20T04:12:57.533003"
+    },
+    {
+      "english": "Where is your mom, please?",
+      "czech": "Kde je tvoje máma?",
+      "transliteration": "Kde je tvoje máma?",
+      "category": "Family",
+      "generated_at": "2026-12-20T14:07:58.377816"
+    },
+    {
+      "english": "Dad, can I borrow your car?",
+      "czech": "Tati, můžu si půjčit tvoje auto?",
+      "transliteration": "Tati, můžu si půjčit tvoje auto?",
+      "category": "Family",
+      "generated_at": "2026-12-20T14:07:58.377829"
+    },
+    {
+      "english": "I miss my grandparents so much.",
+      "czech": "Strašně mi chybí moji prarodiče.",
+      "transliteration": "Strašně mi chybí moji prarodiče.",
+      "category": "Family",
+      "generated_at": "2026-12-20T14:07:58.377831"
     }
   ],
-  "last_updated": "2026-12-20T04:12:57.533004"
+  "last_updated": "2026-12-20T14:07:58.377833"
 }
