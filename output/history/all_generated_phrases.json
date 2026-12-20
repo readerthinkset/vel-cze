@@ -28601,7 +28601,28 @@
       "transliteration": "Strašně mi chybí moji prarodiče.",
       "category": "Family",
       "generated_at": "2026-12-20T14:07:58.377831"
+    },
+    {
+      "english": "Start with one small try.",
+      "czech": "Začni jedním malým pokusem.",
+      "transliteration": "Začni jedním malým pokusem.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T19:44:24.438432"
+    },
+    {
+      "english": "Take two deep breaths, then go.",
+      "czech": "Dýchej dvakrát zhluboka, a jdi.",
+      "transliteration": "Dýchej dvakrát zhluboka, a jdi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T19:44:24.438444"
+    },
+    {
+      "english": "Count to three, relax your shoulders.",
+      "czech": "Počítej do tří, uvolni ramena.",
+      "transliteration": "Počítej do tří, uvolni ramena.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T19:44:24.438446"
     }
   ],
-  "last_updated": "2026-12-20T14:07:58.377833"
+  "last_updated": "2026-12-20T19:44:24.438449"
 }
