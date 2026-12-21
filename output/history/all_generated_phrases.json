@@ -28622,7 +28622,28 @@
       "transliteration": "Počítej do tří, uvolni ramena.",
       "category": "Numbers",
       "generated_at": "2026-12-20T19:44:24.438446"
+    },
+    {
+      "english": "Thanks, this means a lot to me.",
+      "czech": "Díky, to pro mě hodně znamená.",
+      "transliteration": "Díky, to pro mě hodně znamená.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T04:43:20.638860"
+    },
+    {
+      "english": "Thanks for the quick help today.",
+      "czech": "Díky za dnešní rychlou pomoc.",
+      "transliteration": "Díky za dnešní rychlou pomoc.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T04:43:20.638871"
+    },
+    {
+      "english": "I’m really grateful for your help.",
+      "czech": "Opravdu ti děkuju za pomoc.",
+      "transliteration": "Opravdu ti děkuju za pomoc.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T04:43:20.638873"
     }
   ],
-  "last_updated": "2026-12-20T19:44:24.438449"
+  "last_updated": "2026-12-21T04:43:20.638875"
 }
