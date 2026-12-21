@@ -28643,7 +28643,28 @@
       "transliteration": "Opravdu ti děkuju za pomoc.",
       "category": "Gratitude",
       "generated_at": "2026-12-21T04:43:20.638873"
+    },
+    {
+      "english": "Nice to see you again.",
+      "czech": "Rád vás zase vidím.",
+      "transliteration": "Rád vas zase vidím",
+      "category": "Small Talk",
+      "generated_at": "2026-12-21T17:39:22.638657"
+    },
+    {
+      "english": "How are things lately?",
+      "czech": "Jak se ti teď daří?",
+      "transliteration": "Jak se ti teď daří",
+      "category": "Small Talk",
+      "generated_at": "2026-12-21T17:39:22.638673"
+    },
+    {
+      "english": "Long time no see, by the way.",
+      "czech": "Dlouho jsme se neviděli, mimochodem.",
+      "transliteration": "Dlouho jsme se neviděli, mimochodem",
+      "category": "Small Talk",
+      "generated_at": "2026-12-21T17:39:22.638676"
     }
   ],
-  "last_updated": "2026-12-21T04:43:20.638875"
+  "last_updated": "2026-12-21T17:39:22.638679"
 }
