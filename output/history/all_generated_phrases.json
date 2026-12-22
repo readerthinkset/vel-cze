@@ -28727,7 +28727,28 @@
       "transliteration": "Pokračuj, i když to jde pomalu.",
       "category": "Patience",
       "generated_at": "2026-12-22T15:38:11.901093"
+    },
+    {
+      "english": "The sky is pale, almost white.",
+      "czech": "Obloha je světlá, skoro bílá.",
+      "transliteration": "Obloha je světlá, skoro bilá.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T21:14:02.597462"
+    },
+    {
+      "english": "It’s windy today, cars sway a bit.",
+      "czech": "Dnes je větrno, auta se trochu houpou.",
+      "transliteration": "Dnes je vetrno, auta se trochu houpu.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T21:14:02.597477"
+    },
+    {
+      "english": "The rain is falling, straight and steady.",
+      "czech": "Prší pořád, rovnoměrně a bez ustání.",
+      "transliteration": "Prší pořád, rovnoměrně a bez ustání.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T21:14:02.597479"
     }
   ],
-  "last_updated": "2026-12-22T15:38:11.901094"
+  "last_updated": "2026-12-22T21:14:02.597481"
 }
