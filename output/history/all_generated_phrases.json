@@ -28706,7 +28706,28 @@
       "transliteration": "Seko, pojď se mnou ven, prosím.",
       "category": "Family Terms",
       "generated_at": "2026-12-22T05:59:12.824199"
+    },
+    {
+      "english": "Slow down, you'll manage in time.",
+      "czech": "Zpomal, zvládneš to včas.",
+      "transliteration": "Zpomaľ, zvládneš to včas.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T15:38:11.901079"
+    },
+    {
+      "english": "Don’t rush it, it will work out.",
+      "czech": "Nehodni to, ono se to spraví.",
+      "transliteration": "Nehonni to, ono se to spraví.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T15:38:11.901091"
+    },
+    {
+      "english": "Keep going, even if it's slow.",
+      "czech": "Pokračuj, i když to jde pomalu.",
+      "transliteration": "Pokračuj, i když to jde pomalu.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T15:38:11.901093"
     }
   ],
-  "last_updated": "2026-12-22T05:59:12.824200"
+  "last_updated": "2026-12-22T15:38:11.901094"
 }
