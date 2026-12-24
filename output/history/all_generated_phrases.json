@@ -28853,7 +28853,28 @@
       "transliteration": "Užívej si čas s lidmi, co máš rád/a.",
       "category": "Holidays",
       "generated_at": "2026-12-24T15:29:40.743241"
+    },
+    {
+      "english": "How much are tickets for this?",
+      "czech": "Kolik stojí lístky na tohle?",
+      "transliteration": "Kolik stoyí lístky na tohohle?",
+      "category": "Travel",
+      "generated_at": "2026-12-24T20:59:12.751934"
+    },
+    {
+      "english": "Is it safe to walk here?",
+      "czech": "Je tu bezpečno chodit?",
+      "transliteration": "Je tu bezpečno chodit?",
+      "category": "Travel",
+      "generated_at": "2026-12-24T20:59:12.751949"
+    },
+    {
+      "english": "What time does it close?",
+      "czech": "V kolik to zavírá?",
+      "transliteration": "V kolik to zavírá?",
+      "category": "Travel",
+      "generated_at": "2026-12-24T20:59:12.751950"
     }
   ],
-  "last_updated": "2026-12-24T15:29:40.743242"
+  "last_updated": "2026-12-24T20:59:12.751952"
 }
