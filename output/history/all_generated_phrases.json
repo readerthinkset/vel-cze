@@ -28811,7 +28811,28 @@
       "transliteration": "Ten basák je neskutečně příjemnej.",
       "category": "Music",
       "generated_at": "2026-12-23T21:00:43.665227"
+    },
+    {
+      "english": "Help me, I’m lost, please.",
+      "czech": "Pomoz mi, jsem ztracený, prosím.",
+      "transliteration": "Pomož mi, jsem ztracenej, prosím.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T05:59:43.459703"
+    },
+    {
+      "english": "Do you speak a bit slower?",
+      "czech": "Mluvíš trochu pomaleji?",
+      "transliteration": "Mluvíš trochu pomaleji?",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T05:59:43.459717"
+    },
+    {
+      "english": "I didn’t catch that, sorry.",
+      "czech": "To jsem neslyšel, promiň.",
+      "transliteration": "To jsem neslyšel, promiň.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T05:59:43.459719"
     }
   ],
-  "last_updated": "2026-12-23T21:00:43.665229"
+  "last_updated": "2026-12-24T05:59:43.459721"
 }
