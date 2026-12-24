@@ -28832,7 +28832,28 @@
       "transliteration": "To jsem neslyšel, promiň.",
       "category": "Purpose",
       "generated_at": "2026-12-24T05:59:43.459719"
+    },
+    {
+      "english": "Wishing you a joyful holiday season.",
+      "czech": "Přeju vám veselé sváteční období.",
+      "transliteration": "Přeju vám veselé sváteční období.",
+      "category": "Holidays",
+      "generated_at": "2026-12-24T15:29:40.743229"
+    },
+    {
+      "english": "May your home be filled with warmth.",
+      "czech": "Ať je váš domov plný tepla.",
+      "transliteration": "Áť je váš domov plný tepla.",
+      "category": "Holidays",
+      "generated_at": "2026-12-24T15:29:40.743239"
+    },
+    {
+      "english": "Enjoy time with people you love.",
+      "czech": "Užívej si čas s lidmi, co máš rád",
+      "transliteration": "Užívej si čas s lidmi, co máš rád/a.",
+      "category": "Holidays",
+      "generated_at": "2026-12-24T15:29:40.743241"
     }
   ],
-  "last_updated": "2026-12-24T05:59:43.459721"
+  "last_updated": "2026-12-24T15:29:40.743242"
 }
