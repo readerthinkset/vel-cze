@@ -28874,7 +28874,28 @@
       "transliteration": "V kolik to zavírá?",
       "category": "Travel",
       "generated_at": "2026-12-24T20:59:12.751950"
+    },
+    {
+      "english": "Hi, can I have a menu, please?",
+      "czech": "Ahoj, můžete mi dát jídelní lístek?",
+      "transliteration": "Ahoj, můžete mi dát jídelní lístek?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-25T05:09:42.378497"
+    },
+    {
+      "english": "What kind of coffee do you recommend?",
+      "czech": "Jakou kávu byste doporučil?",
+      "transliteration": "Jakou kávu byste doporučil?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-25T05:09:42.378509"
+    },
+    {
+      "english": "Do you have oat milk today?",
+      "czech": "Míváte dneska ovesné mléko?",
+      "transliteration": "Míváte dneska ovesné mléko?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-25T05:09:42.378510"
     }
   ],
-  "last_updated": "2026-12-24T20:59:12.751952"
+  "last_updated": "2026-12-25T05:09:42.378511"
 }
