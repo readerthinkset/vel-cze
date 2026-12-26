@@ -28958,7 +28958,28 @@
       "transliteration": "Už je čas, pojďme hned.",
       "category": "Time",
       "generated_at": "2026-12-26T05:08:06.140702"
+    },
+    {
+      "english": "Can I try this on here?",
+      "czech": "Můžu si to zkusit tady?",
+      "transliteration": "Můžu si to zkusit tady?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T14:44:01.191174"
+    },
+    {
+      "english": "Where are the fitting rooms?",
+      "czech": "Kde jsou kabinky na zkoušení?",
+      "transliteration": "Kde jsou kabinky na zkoušení?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T14:44:01.191186"
+    },
+    {
+      "english": "Is there a size chart?",
+      "czech": "Máte tady velikostní tabulku?",
+      "transliteration": "Máte tady velikostní tabulku?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T14:44:01.191188"
     }
   ],
-  "last_updated": "2026-12-26T05:08:06.140704"
+  "last_updated": "2026-12-26T14:44:01.191190"
 }
