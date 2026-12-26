@@ -28937,7 +28937,28 @@
       "transliteration": "Kolem poledne je to blankytně modré.",
       "category": "Colors",
       "generated_at": "2026-12-25T21:03:11.878937"
+    },
+    {
+      "english": "The minutes pass, and I’m late.",
+      "czech": "Minuty ubíhají, a já jsem pozdě.",
+      "transliteration": "Minuty ubíhají, a já jsem pozdě.",
+      "category": "Time",
+      "generated_at": "2026-12-26T05:08:06.140681"
+    },
+    {
+      "english": "Just a moment, I’ll be quick.",
+      "czech": "Počkej chvilku, hned to udělám.",
+      "transliteration": "Počkej chvilku, hned to udělám.",
+      "category": "Time",
+      "generated_at": "2026-12-26T05:08:06.140700"
+    },
+    {
+      "english": "It’s time, let’s get going now.",
+      "czech": "Už je čas, pojďme hned.",
+      "transliteration": "Už je čas, pojďme hned.",
+      "category": "Time",
+      "generated_at": "2026-12-26T05:08:06.140702"
     }
   ],
-  "last_updated": "2026-12-25T21:03:11.878939"
+  "last_updated": "2026-12-26T05:08:06.140704"
 }
