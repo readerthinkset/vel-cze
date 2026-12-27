@@ -29042,7 +29042,28 @@
       "transliteration": "Bolí mě rameno z nošení tašek.",
       "category": "Body Parts",
       "generated_at": "2026-12-27T15:08:23.647258"
+    },
+    {
+      "english": "Set a spending limit for this week.",
+      "czech": "Nastav si limit výdajů na tenhle týden.",
+      "transliteration": "Nastav si limit výdajů na tenhle týden.",
+      "category": "Finance",
+      "generated_at": "2026-12-27T20:19:20.857314"
+    },
+    {
+      "english": "Know your income before you plan.",
+      "czech": "Nejdřív si zjisti příjem, a pak plánuj.",
+      "transliteration": "Nejdřív si zjisti příjem, a pak plánuj.",
+      "category": "Finance",
+      "generated_at": "2026-12-27T20:19:20.857329"
+    },
+    {
+      "english": "Don’t buy it if it’s not needed.",
+      "czech": "Když to nepotřebuješ, nekupuj to.",
+      "transliteration": "Když to nepotřebuješ, nekupuj to.",
+      "category": "Finance",
+      "generated_at": "2026-12-27T20:19:20.857330"
     }
   ],
-  "last_updated": "2026-12-27T15:08:23.647260"
+  "last_updated": "2026-12-27T20:19:20.857332"
 }
