@@ -29084,7 +29084,28 @@
       "transliteration": "Zapiš si to a pak to přečti.",
       "category": "Education",
       "generated_at": "2026-12-28T05:24:16.229658"
+    },
+    {
+      "english": "Hi there, let’s practice Czech together.",
+      "czech": "Ahoj, pojďme si zkusit česky spolu.",
+      "transliteration": "Ahoj, pojďme si zkusit česky spolu.",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T18:40:53.509847"
+    },
+    {
+      "english": "Hello! How’s it going today, česky?",
+      "czech": "Nazdar! Jak se dneska máš?",
+      "transliteration": "Nazdar! Jak se dneska máš?",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T18:40:53.509864"
+    },
+    {
+      "english": "Hey, good to see you again.",
+      "czech": "Čau, rád tě zase vidím.",
+      "transliteration": "Čau, rád tě zase vidím.",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T18:40:53.509865"
     }
   ],
-  "last_updated": "2026-12-28T05:24:16.229660"
+  "last_updated": "2026-12-28T18:40:53.509868"
 }
