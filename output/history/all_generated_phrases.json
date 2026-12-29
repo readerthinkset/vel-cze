@@ -29126,7 +29126,28 @@
       "transliteration": "Do-bře, teď to řek-ni ce-lé.",
       "category": "Confidence",
       "generated_at": "2026-12-29T00:24:49.707864"
+    },
+    {
+      "english": "I let go, and everything eases.",
+      "czech": "Pustím to, a hned je to lehčí.",
+      "transliteration": "Pustím to, a hned je to lehčí.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T06:28:27.166820"
+    },
+    {
+      "english": "I hear my own thoughts, finally calm.",
+      "czech": "Konečně slyším svoje myšlenky, v klidu.",
+      "transliteration": "Konečně slyším svoje myšlenky, v klidu.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T06:28:27.166836"
+    },
+    {
+      "english": "My shoulders drop, I can relax.",
+      "czech": "Spadnou mi ramena, můžu vypnout.",
+      "transliteration": "Spadnou mi ramena, můžu vypnout.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T06:28:27.166839"
     }
   ],
-  "last_updated": "2026-12-29T00:24:49.707867"
+  "last_updated": "2026-12-29T06:28:27.166841"
 }
