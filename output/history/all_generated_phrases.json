@@ -29168,7 +29168,28 @@
       "transliteration": "Zklidníš mě, i když mlčíš.",
       "category": "Love",
       "generated_at": "2026-12-29T16:16:48.234978"
+    },
+    {
+      "english": "Can you show me another color?",
+      "czech": "Můžete mi ukázat jinou barvu?",
+      "transliteration": "Můžete mi ukázat jinou barvu?",
+      "category": "Clothes",
+      "generated_at": "2026-12-29T22:00:11.649552"
+    },
+    {
+      "english": "How much does this jacket cost?",
+      "czech": "Kolik stojí tahle bunda?",
+      "transliteration": "Kolik stojí tahle bunda?",
+      "category": "Clothes",
+      "generated_at": "2026-12-29T22:00:11.649564"
+    },
+    {
+      "english": "Is the fabric breathable and light?",
+      "czech": "Je ta látka prodyšná a lehká?",
+      "transliteration": "Je ta látka prodyšná a lehká?",
+      "category": "Clothes",
+      "generated_at": "2026-12-29T22:00:11.649566"
     }
   ],
-  "last_updated": "2026-12-29T16:16:48.234980"
+  "last_updated": "2026-12-29T22:00:11.649569"
 }
