@@ -29147,7 +29147,28 @@
       "transliteration": "Spadnou mi ramena, můžu vypnout.",
       "category": "Happiness",
       "generated_at": "2026-12-29T06:28:27.166839"
+    },
+    {
+      "english": "When you text me, I glow inside.",
+      "czech": "Když mi napíšeš, hned se rozsvítím.",
+      "transliteration": "Když mi napišeš, hned se rozsvítím.",
+      "category": "Love",
+      "generated_at": "2026-12-29T16:16:48.234964"
+    },
+    {
+      "english": "I want your laugh in my day.",
+      "czech": "Chci slyšet tvoje smích v průběhu dne.",
+      "transliteration": "Chci slyšet tvoje smích v průběhu dne.",
+      "category": "Love",
+      "generated_at": "2026-12-29T16:16:48.234976"
+    },
+    {
+      "english": "You calm me, even with silence.",
+      "czech": "Zklidníš mě, i když mlčíš.",
+      "transliteration": "Zklidníš mě, i když mlčíš.",
+      "category": "Love",
+      "generated_at": "2026-12-29T16:16:48.234978"
     }
   ],
-  "last_updated": "2026-12-29T06:28:27.166841"
+  "last_updated": "2026-12-29T16:16:48.234980"
 }
