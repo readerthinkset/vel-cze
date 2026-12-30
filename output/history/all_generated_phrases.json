@@ -29189,7 +29189,28 @@
       "transliteration": "Je ta látka prodyšná a lehká?",
       "category": "Clothes",
       "generated_at": "2026-12-29T22:00:11.649566"
+    },
+    {
+      "english": "Say it, not too quickly, please.",
+      "czech": "Řekni to, prosím, ne moc rychle.",
+      "transliteration": "Řekni to, prosím, ne moc rychle",
+      "category": "Directions",
+      "generated_at": "2026-12-30T05:34:17.608722"
+    },
+    {
+      "english": "Try it again, and keep it calm.",
+      "czech": "Zkus to znovu, ať to zní klidně.",
+      "transliteration": "Zkus to znovu, ať to zní klidně",
+      "category": "Directions",
+      "generated_at": "2026-12-30T05:34:17.608738"
+    },
+    {
+      "english": "Start from the front of your mouth.",
+      "czech": "Začni tím dopředu v puse.",
+      "transliteration": "Začni tím dopředu v puse",
+      "category": "Directions",
+      "generated_at": "2026-12-30T05:34:17.608740"
     }
   ],
-  "last_updated": "2026-12-29T22:00:11.649569"
+  "last_updated": "2026-12-30T05:34:17.608742"
 }
