@@ -29210,7 +29210,28 @@
       "transliteration": "Začni tím dopředu v puse",
       "category": "Directions",
       "generated_at": "2026-12-30T05:34:17.608740"
+    },
+    {
+      "english": "Can we talk about this now?",
+      "czech": "Můžeme si o tom teď promluvit?",
+      "transliteration": "Můžeme si o tom teď promluvit?",
+      "category": "Work",
+      "generated_at": "2026-12-30T15:50:21.345842"
+    },
+    {
+      "english": "I just need a quick answer.",
+      "czech": "Potřebuju jen rychlou odpověď.",
+      "transliteration": "Potřebuju jen rychlou odpověď.",
+      "category": "Work",
+      "generated_at": "2026-12-30T15:50:21.345859"
+    },
+    {
+      "english": "I’ll deal with it in a minute.",
+      "czech": "Za chvíli se s tím popasuju.",
+      "transliteration": "Za chvíli se s tím popasuju.",
+      "category": "Work",
+      "generated_at": "2026-12-30T15:50:21.345861"
     }
   ],
-  "last_updated": "2026-12-30T05:34:17.608742"
+  "last_updated": "2026-12-30T15:50:21.345863"
 }
