@@ -29273,7 +29273,28 @@
       "transliteration": "Dobře, drž si svůj rytmus",
       "category": "Success",
       "generated_at": "2026-12-31T05:35:53.796817"
+    },
+    {
+      "english": "Hi there, how are you doing?",
+      "czech": "Ahoj, jak se máš?",
+      "transliteration": "Ahoj, jak se máš?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-31T16:02:50.272244"
+    },
+    {
+      "english": "Good morning, how was your night?",
+      "czech": "Dobré ráno, jak se ti spalo?",
+      "transliteration": "Dobré ráno, jak se ti spalo?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-31T16:02:50.272257"
+    },
+    {
+      "english": "Not too bad, what about you?",
+      "czech": "Celkem to jde, a ty?",
+      "transliteration": "Celkem to jde, a ty?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-31T16:02:50.272259"
     }
   ],
-  "last_updated": "2026-12-31T05:35:53.796819"
+  "last_updated": "2026-12-31T16:02:50.272261"
 }
