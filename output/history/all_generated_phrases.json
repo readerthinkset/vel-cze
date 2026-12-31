@@ -29252,7 +29252,28 @@
       "transliteration": "Na-zdar, dnes-ka se zkou-ším do-mlu-vit tchets-ky.",
       "category": "Introductions",
       "generated_at": "2026-12-30T21:46:25.642359"
+    },
+    {
+      "english": "Nice, that’s exactly what I meant.",
+      "czech": "Super, přesně to jsem myslel.",
+      "transliteration": "Su-per, presně to jsem myslel",
+      "category": "Success",
+      "generated_at": "2026-12-31T05:35:53.796800"
+    },
+    {
+      "english": "Great, you said it naturally.",
+      "czech": "Výborně, zní to přirozeně.",
+      "transliteration": "Vijborně, zní to přirozeně",
+      "category": "Success",
+      "generated_at": "2026-12-31T05:35:53.796816"
+    },
+    {
+      "english": "Good job, keep your rhythm.",
+      "czech": "Dobře, drž si svůj rytmus.",
+      "transliteration": "Dobře, drž si svůj rytmus",
+      "category": "Success",
+      "generated_at": "2026-12-31T05:35:53.796817"
     }
   ],
-  "last_updated": "2026-12-30T21:46:25.642361"
+  "last_updated": "2026-12-31T05:35:53.796819"
 }
