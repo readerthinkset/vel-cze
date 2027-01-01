@@ -29357,7 +29357,28 @@
       "transliteration": "Jsem ráda, že spolu můžeme být upřímní.",
       "category": "Relationships",
       "generated_at": "2027-01-01T16:26:39.315577"
+    },
+    {
+      "english": "I’m glad I can be myself with you.",
+      "czech": "Jsem rád, že můžu být s tebou sám sebou.",
+      "transliteration": "Jsem rad, ze muzu byt s tebou sam sebou.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T21:56:09.750823"
+    },
+    {
+      "english": "When you text, my day feels lighter.",
+      "czech": "Když mi napíšeš, je mi ten den hned líp.",
+      "transliteration": "Když mi napišes, je mi ten den hned líp.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T21:56:09.750840"
+    },
+    {
+      "english": "You make tough days feel manageable.",
+      "czech": "S tebou jsou i těžké dny snesitelnější.",
+      "transliteration": "S tebou jsoui težké dny snesitelnejší.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T21:56:09.750842"
     }
   ],
-  "last_updated": "2027-01-01T16:26:39.315579"
+  "last_updated": "2027-01-01T21:56:09.750844"
 }
