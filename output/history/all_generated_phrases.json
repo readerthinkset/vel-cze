@@ -29336,7 +29336,28 @@
       "transliteration": "Jen se dívám, děkuju.",
       "category": "Basic Phrases",
       "generated_at": "2027-01-01T05:55:55.755615"
+    },
+    {
+      "english": "Thank you, really, for always listening.",
+      "czech": "Díky, fakt, že vždycky posloucháš.",
+      "transliteration": "Dy-ku, fakt, že vzdycky posloucháš.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T16:26:39.315559"
+    },
+    {
+      "english": "When you call, I instantly relax.",
+      "czech": "Když zavoláš, hned se uklidním.",
+      "transliteration": "Když zavoláš, hned se uklidním.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T16:26:39.315575"
+    },
+    {
+      "english": "I’m glad we can be honest.",
+      "czech": "Jsem rád",
+      "transliteration": "Jsem ráda, že spolu můžeme být upřímní.",
+      "category": "Relationships",
+      "generated_at": "2027-01-01T16:26:39.315577"
     }
   ],
-  "last_updated": "2027-01-01T05:55:55.755616"
+  "last_updated": "2027-01-01T16:26:39.315579"
 }
